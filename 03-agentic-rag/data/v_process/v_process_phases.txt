@@ -1,0 +1,86 @@
+V-MODEL PHASES - DETAILED DESCRIPTION
+
+The V-Model consists of nine primary phases arranged on both sides of the V. The left descending side covers development/decomposition phases, and the right ascending side covers integration and testing phases. Each left-side phase corresponds directly to a right-side phase, forming the verification and validation pairs.
+
+LEFT SIDE: DEVELOPMENT PHASES
+
+1. REQUIREMENTS ANALYSIS (Business Requirements Specification)
+
+This is the starting point of the V-Model. During requirements analysis, the project team works with stakeholders to elicit, analyze, and document what the system must do. The output is a Software Requirements Specification (SRS) or Business Requirements Specification (BRS) that captures functional requirements (what the system does), non-functional requirements (performance, security, reliability), interface requirements, and constraints.
+
+Key activities include stakeholder interviews, use case development, requirements workshops, and requirements reviews. The requirements analyst must ensure all requirements are complete, consistent, unambiguous, verifiable, and traceable. A requirements traceability matrix (RTM) begins being populated at this stage.
+
+Corresponding testing phase: User Acceptance Testing (UAT). The test plans for UAT are drafted in parallel with requirements analysis, ensuring every business requirement has a corresponding acceptance test criterion.
+
+Entry criteria: Project charter approved, stakeholders identified, business case established.
+Exit criteria: SRS reviewed and signed off by all stakeholders, UAT test plan drafted.
+
+2. SYSTEM DESIGN (High-Level Design)
+
+Once requirements are established, system design translates those requirements into a high-level architecture. The system is broken down into subsystems and modules. Key architectural decisions are made: technology stack selection, deployment architecture (on-premise, cloud, hybrid), integration points with external systems, and high-level data flows.
+
+The output of this phase is a System Design Document (SDD) that describes the overall system architecture, major components and their interactions, hardware/software split (for embedded systems), and key design principles. Non-functional requirements like scalability, security architecture, and disaster recovery strategies are addressed here.
+
+Corresponding testing phase: System Testing. System test plans are drafted during this phase, focusing on end-to-end behavior of the complete system as described in the system design.
+
+Entry criteria: SRS signed off, architecture team assigned.
+Exit criteria: SDD reviewed and approved, system test plan drafted.
+
+3. ARCHITECTURE DESIGN (Detailed System Design)
+
+Architecture design refines the system design to a more detailed level, defining subsystem interfaces, communication protocols, and data structures. For software-intensive systems, this includes defining the software architecture: layer patterns (MVC, microservices, event-driven), database schema at a high level, API contracts, and security mechanisms.
+
+In embedded or hardware-software co-design projects, this phase includes hardware-software interface (HSI) definitions. The result is an Architecture Design Document that provides enough detail for individual module design to proceed independently.
+
+Corresponding testing phase: Integration Testing. Integration test plans are developed here, specifying how modules will be combined and what interface behaviors will be verified.
+
+Entry criteria: SDD approved, architecture team identified module boundaries.
+Exit criteria: Architecture design document complete, integration test plan drafted.
+
+4. MODULE DESIGN (Low-Level Design)
+
+Module design, also called low-level design (LLD), breaks the architecture down to the level of individual modules, classes, functions, and algorithms. Each module is specified in sufficient detail that a developer can implement it without further design decisions. This includes: class diagrams, sequence diagrams, state machines, algorithm specifications, database table definitions, and API endpoint specifications.
+
+The Module Design Document (MDD) is the primary output. It acts as a bridge between architecture and coding, ensuring developers understand not just what to build but how to build it.
+
+Corresponding testing phase: Unit Testing. Unit test plans and test cases are developed alongside module design, ensuring every module has testable specifications.
+
+Entry criteria: Architecture design approved.
+Exit criteria: MDD reviewed, unit test plan drafted.
+
+5. CODING (Implementation)
+
+The coding phase is at the bottom of the V, the point where the two sides meet. Developers implement the modules according to the module design documents. This phase includes writing source code, conducting code reviews, performing static analysis, and creating unit tests.
+
+Best practices include following coding standards, using version control, conducting peer reviews, and ensuring code coverage metrics are met. The output is working source code and unit test code, along with build scripts and deployment configuration.
+
+Entry criteria: MDD approved, development environment configured.
+Exit criteria: All modules coded, code reviews completed, unit tests written and passing, static analysis issues resolved.
+
+RIGHT SIDE: TESTING PHASES (ascending)
+
+6. UNIT TESTING
+
+Unit testing verifies each module or component in isolation against its module design specification. Tests are typically automated and written by developers or test engineers. The goal is to confirm that every function, method, or procedure behaves correctly for valid inputs, edge cases, and invalid inputs.
+
+Unit testing tools (e.g., JUnit, pytest, NUnit) are used to automate execution. Code coverage metrics (line, branch, path coverage) are measured. Defects found are logged, fixed, and retested. The unit testing phase produces a Unit Test Report documenting test cases executed, pass/fail results, defects found, and coverage achieved.
+
+7. INTEGRATION TESTING
+
+Integration testing verifies that modules work together correctly when combined. Testing progresses in stages: bottom-up (testing lower-level modules first), top-down (testing higher-level modules with stubs for lower ones), or big-bang (combining all modules at once). Modern projects often use continuous integration to automate integration testing.
+
+Focus areas include interface contracts between modules, data flow across module boundaries, error handling for cross-module exceptions, and performance of integrated components. Integration test reports document all interface tests, defects, and resolutions.
+
+8. SYSTEM TESTING
+
+System testing validates the entire integrated system against the system requirements. This is typically performed by an independent test team in an environment that mirrors production. System testing covers:
+- Functional testing: Does the system do what the SRS requires?
+- Performance testing: Does it meet response time and throughput requirements?
+- Security testing: Does it resist common attack vectors?
+- Reliability testing: Does it maintain stable operation over extended periods?
+- Usability testing: Is the interface intuitive?
+- Recovery testing: Does it recover gracefully from failures?
+
+9. USER ACCEPTANCE TESTING (UAT)
+
+UAT is the final validation step before deployment. End users or their representatives execute test scenarios based on real-world use cases to confirm the system meets their business needs. UAT may include alpha testing (controlled environment) and beta testing (limited production deployment). Successful UAT results in formal sign-off authorizing production deployment.

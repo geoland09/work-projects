@@ -1,0 +1,7 @@
+pyautogen>=0.10.0
+autogen-ext[anthropic]>=0.7.0
+tiktoken>=0.7.0
+streamlit>=1.40.0
+python-dotenv>=1.0.0
+chromadb>=0.5.0
+sentence-transformers>=3.0.0

@@ -1,0 +1,9 @@
+pyautogen
+autogen-ext[anthropic]
+tiktoken
+anthropic
+streamlit
+python-dotenv
+pydantic
+PyPDF2
+fpdf2

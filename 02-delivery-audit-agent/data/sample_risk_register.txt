@@ -1,0 +1,76 @@
+RISK REGISTER
+Project: CRM System Modernisation — Phase 1
+Version: 1.0
+Date: 30 March 2026
+Owner: Sandra Popa (PM)
+
+---
+
+RISK REGISTER TABLE
+
+RISK-001: Data Migration Failure
+Description: Legacy CRM data may contain inconsistencies or corrupt records that cause migration
+scripts to fail or produce incorrect results in the Salesforce target system.
+Impact Rating: High (4/5)
+Probability Rating: Medium (3/5)
+Mitigation Plan: Conduct data profiling and cleansing during Discovery phase. Run migration in
+iterative batches with automated validation checks. Maintain rollback capability for 30 days post go-live.
+Risk Owner: Tomasz Lewandowski (Business Analyst)
+Residual Risk: Medium — even with cleansing, some legacy data anomalies may persist; ongoing
+data quality monitoring will be set up post go-live.
+
+---
+
+RISK-002: ERP Integration Complexity
+Description: The integration between Salesforce and the SAP ERP system may be more complex than
+initially estimated due to undocumented API endpoints and custom SAP configurations.
+Impact Rating: High (4/5)
+Probability Rating: Medium (3/5)
+Mitigation Plan: Request full API documentation from Acme IT in week 1. Schedule a technical
+spike during Phase A to assess integration complexity before committing to estimates.
+Risk Owner: Marcus Schmidt (Integration Engineer)
+Residual Risk: Low-Medium — technical spike will de-risk integration; escalation path agreed with CTO.
+
+---
+
+RISK-003: Key Resource Unavailability
+Description: Loss of a key team member (e.g., Salesforce Developer or Integration Engineer) during
+a critical project phase could delay delivery.
+Impact Rating: High (4/5)
+Probability Rating: Low (2/5)
+Mitigation Plan: Ensure knowledge transfer and documentation throughout the project. Identify backup
+resources within BrightPath bench.
+NOTE: No formal risk owner has been assigned for this risk. Residual risk assessment is also
+missing from this entry — to be completed in the next register update.
+
+---
+
+RISK-004: Scope Creep
+Description: Client stakeholders may request additional features or changes during UAT that were
+not included in the original SoW, leading to budget and timeline overruns.
+Impact Rating: Medium (3/5)
+Probability Rating: High (4/5)
+Mitigation Plan: Enforce formal change control process. All scope changes require written approval
+from the client executive sponsor and a formal impact assessment before implementation.
+NOTE: Risk ID is present. However, this entry is missing a formal risk owner assignment.
+Residual risk level has not been documented.
+
+---
+
+RISK-005: Low User Adoption
+Description: End-users may resist transitioning from the familiar legacy CRM to the new Salesforce
+system, reducing the realised business value of the implementation.
+Impact Rating: Medium (3/5)
+Probability Rating: Medium (3/5)
+Mitigation Plan: Engage Change Manager early (once resource confirmed). Conduct role-based training
+sessions and provide post go-live support through hypercare period.
+Risk Owner: (TBD — Change Manager role not yet filled)
+Residual Risk: The residual risk for this item has not been formally assessed pending confirmation
+of the Change Manager resource.
+
+---
+
+SUMMARY NOTE:
+This risk register covers the five highest-priority risks identified at project initiation. A full
+risk review will be conducted at the end of each project phase. Several entries above are incomplete
+and will be updated in the next steering committee meeting (scheduled 10 April 2026).

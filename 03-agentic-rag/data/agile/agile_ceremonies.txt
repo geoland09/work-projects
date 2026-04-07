@@ -1,0 +1,120 @@
+AGILE CEREMONIES - SCRUM EVENTS IN DETAIL
+
+Scrum defines four formal events (ceremonies) plus the sprint itself as the container event. These ceremonies provide the structure, rhythm, and feedback loops that make Scrum work. Each ceremony has a specific purpose, a time-box (maximum duration), participants, and expected outcomes.
+
+THE SPRINT
+
+The sprint is the heartbeat of Scrum. A sprint is a time-box of one month or less during which a "Done," usable, and potentially releasable product increment is created. Sprints have consistent durations throughout a product's development. A new sprint starts immediately after the conclusion of the previous sprint.
+
+Key sprint characteristics:
+- Fixed duration: Once a sprint length is chosen (typically 1, 2, 3, or 4 weeks), it should be consistent. The most common sprint length is 2 weeks.
+- No changes that would endanger the sprint goal: The sprint goal should remain stable once the sprint starts, protecting the team's focus.
+- Scope may be clarified and re-negotiated: As the team learns more, scope can be renegotiated between the Product Owner and development team.
+- A sprint can be cancelled: Only the Product Owner can cancel a sprint, typically when the sprint goal becomes obsolete due to business changes.
+
+The sprint contains all other Scrum events: sprint planning, daily scrums, sprint review, and sprint retrospective.
+
+1. SPRINT PLANNING
+
+Purpose: Define what can be delivered in the sprint and how that work will be achieved.
+Duration: Maximum 8 hours for a one-month sprint (proportionally shorter for shorter sprints).
+Participants: Entire Scrum Team (Product Owner, Scrum Master, Development Team).
+
+Sprint planning answers two questions:
+- What can be done this sprint? The Development Team selects items from the Product Backlog they forecast they can complete in the sprint. The Product Owner clarifies requirements and priorities. The team may negotiate scope with the Product Owner.
+- How will the chosen work get done? The Development Team decomposes selected Product Backlog Items (PBIs) into tasks, typically in hours. This creates the Sprint Backlog.
+
+The Sprint Goal is a concise statement of the objective the team will achieve during the sprint. It gives the development team guidance and flexibility in implementation. A good sprint goal sounds like: "Enable customers to complete a purchase" rather than "Complete items 1-7 from the backlog."
+
+Key inputs to sprint planning:
+- Product Backlog (with estimates and priorities set by Product Owner)
+- Latest product increment
+- Team's projected capacity for the sprint
+- Definition of Done
+
+Key outputs:
+- Sprint Goal
+- Sprint Backlog (selected PBIs + decomposed tasks)
+- Team's initial plan for achieving the sprint goal
+
+Best practices:
+- Backlog items should be refined (clarified and estimated) before sprint planning; sprint planning is not the time for extensive refinement.
+- Ensure items meet the Definition of Ready before including them in a sprint.
+- Focus on understanding the "why" (sprint goal) not just the "what" (list of tasks).
+
+2. DAILY SCRUM (DAILY STANDUP)
+
+Purpose: Synchronize activities and create a plan for the next 24 hours; inspect progress toward the sprint goal.
+Duration: 15 minutes, held at the same time and place every day to reduce complexity.
+Participants: Development Team (Scrum Master ensures it happens; Product Owner may attend but doesn't need to).
+
+The Daily Scrum is a brief synchronization meeting, not a status report to management. The Development Team uses it to coordinate, surface impediments, and maintain shared awareness.
+
+Traditional format (three questions):
+- What did I do yesterday that helped the development team meet the sprint goal?
+- What will I do today to help the development team meet the sprint goal?
+- Do I see any impediment that prevents me or the development team from meeting the sprint goal?
+
+Modern alternatives: Many teams move away from the rigid three-question format to more conversational approaches, walking the Sprint Backlog (reviewing each task's status) or using a Kanban board walk.
+
+Key principles:
+- 15-minute timebox is sacred. Detailed discussions happen after the standup.
+- The meeting is for the developers, by the developers. It is not a status meeting for stakeholders.
+- Impediments surfaced in the standup should be resolved outside the standup (by the Scrum Master or developers).
+- Held at the same time each day builds habit and reduces scheduling friction.
+
+3. SPRINT REVIEW
+
+Purpose: Inspect the outcome of the sprint and determine future adaptations.
+Duration: Maximum 4 hours for a one-month sprint.
+Participants: Scrum Team and key stakeholders invited by the Product Owner.
+
+The sprint review is often misconceived as a simple demo. While demonstration of working software is a central part, the review is fundamentally a collaborative working session to inspect the increment and adapt the product backlog.
+
+Agenda elements:
+- The Product Owner explains which Product Backlog items have been "Done" and which have not been completed.
+- The Development Team discusses what went well, what problems they ran into, and how those problems were solved.
+- The Development Team demonstrates the work that is "Done" and answers questions about the increment.
+- The Product Owner discusses the Product Backlog as it stands. They project likely target dates and deliverables based on progress to date.
+- The entire group collaborates on what to do next: new items, priority changes, changed market conditions.
+- Review of the timeline, budget, potential capabilities, and marketplace.
+
+Key outputs:
+- Revised Product Backlog with updated priorities
+- Stakeholder feedback incorporated
+- Updated forecast of future sprints
+- Updated release plan (if applicable)
+
+What a sprint review is NOT:
+- A formal acceptance gate (that's for the Definition of Done)
+- A performance review of the development team
+- Just a demo — it must include collaboration on future direction
+
+4. SPRINT RETROSPECTIVE
+
+Purpose: Inspect the past sprint regarding people, relationships, process, and tools; create a plan for implementing improvements.
+Duration: Maximum 3 hours for a one-month sprint.
+Participants: Scrum Team (Scrum Master, Development Team, and optionally the Product Owner).
+
+The retrospective is Scrum's mechanism for continuous improvement. While the sprint review focuses on the product, the retrospective focuses on the team and its ways of working. It answers: How can we work better?
+
+Classic retrospective format (What Went Well / What Didn't / What to Try):
+- Gather data: What happened during the sprint?
+- Generate insights: Why did things happen the way they did?
+- Decide what to do: What will we change? (One to three specific, actionable improvements)
+
+Popular retrospective formats:
+- Start/Stop/Continue: What should we start doing? Stop doing? Continue doing?
+- 4Ls: Liked, Learned, Lacked, Longed For
+- Sailboat: Wind (helps), Anchors (hinders), Rocks (risks), Sun (goal)
+- Mad/Sad/Glad: Categorize experiences by emotional response
+
+Key principles:
+- The retrospective must result in actionable improvement items added to the next sprint backlog.
+- Psychological safety is essential; team members must feel safe to raise issues without fear of blame.
+- The Scrum Master facilitates but also participates as a team member.
+- Improvements should be measurable: "Improve test coverage" is weak; "Achieve 80% unit test coverage for new code by sprint 5" is actionable.
+
+BACKLOG REFINEMENT (NOT AN OFFICIAL SCRUM EVENT)
+
+While not one of the four formal Scrum events, backlog refinement (sometimes called backlog grooming) is an essential ongoing activity. The development team and Product Owner regularly review, clarify, and estimate Product Backlog items to ensure the backlog is ready for sprint planning. Typically no more than 10% of the development team's capacity is spent on refinement.

@@ -1,0 +1,75 @@
+PROJECT PLAN
+Project: CRM System Modernisation — Phase 1
+Version: 0.9 (Draft)
+Last Updated: 28 March 2026
+Project Manager: Sandra Popa
+
+---
+
+1. WORK BREAKDOWN STRUCTURE (WBS)
+
+1.0 CRM Modernisation Project
+  1.1 Project Management
+    1.1.1 Kick-off meeting
+    1.1.2 Weekly status reporting
+    1.1.3 Steering committee meetings (monthly)
+  1.2 Discovery & Design
+    1.2.1 As-is process mapping
+    1.2.2 Requirements gathering workshops
+    1.2.3 Solution design document
+  1.3 Configuration & Development
+    1.3.1 Salesforce environment setup
+    1.3.2 Custom object and workflow configuration
+    1.3.3 ERP integration development
+    1.3.4 Data migration scripts
+  1.4 Testing
+    1.4.1 System integration testing (SIT)
+    1.4.2 User acceptance testing (UAT)
+    1.4.3 Performance testing
+  1.5 Deployment & Hypercare
+    1.5.1 Production deployment
+    1.5.2 End-user training
+    1.5.3 30-day hypercare support
+
+2. MILESTONES
+
+| Milestone                    | Target Date     |
+|------------------------------|-----------------|
+| Project Kick-off             | 01 April 2026   |
+| Requirements Sign-off        | 30 April 2026   |
+| Design Document Approved     | 15 May 2026     |
+| Development Complete         | 30 June 2026    |
+| SIT Complete                 | 31 July 2026    |
+| UAT Sign-off                 | 22 August 2026  |
+| Go-Live                      | 05 September 2026 |
+| Hypercare End                | 05 October 2026 |
+
+3. RESOURCE ALLOCATION
+
+| Role                    | Name                   | Allocation |
+|-------------------------|------------------------|------------|
+| Project Manager         | Sandra Popa            | 50%        |
+| Business Analyst        | Tomasz Lewandowski     | 100%       |
+| Salesforce Developer    | Ana Ionescu            | 100%       |
+| Integration Engineer    | Marcus Schmidt         | 75%        |
+| QA Engineer             | Priya Sharma           | 100%       |
+| Change Manager          | (TBD)                  | 50%        |
+
+4. DEPENDENCIES
+
+Critical dependencies identified:
+  - Salesforce sandbox provisioned BEFORE configuration begins (blocks 1.3.1)
+  - ERP API documentation received BEFORE integration development starts (blocks 1.3.3)
+  - Data cleansing completed by client BEFORE migration scripts run (blocks 1.3.4)
+  - SIT completion required BEFORE UAT can begin (blocks 1.4.2)
+
+5. NOTES & GAPS
+
+This plan is currently in DRAFT status (v0.9). The following items are still outstanding:
+  - Critical path analysis has NOT yet been performed — will be added in v1.0
+  - No formal risk buffer or contingency time has been built into the schedule
+  - Project baseline has not been formally set; awaiting final sign-off from steering committee
+  - Formal project plan approval and sign-off from the client executive sponsor is pending
+  - Resource for Change Manager role is still TBD
+
+The team acknowledges these gaps and expects to resolve them by 05 April 2026.

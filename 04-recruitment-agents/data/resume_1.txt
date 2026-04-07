@@ -1,0 +1,95 @@
+ALEXANDRA IONESCU
+Senior Python Developer
+Bucharest, Romania | alexandra.ionescu@email.com | +40 721 234 567
+LinkedIn: linkedin.com/in/alexandra-ionescu | GitHub: github.com/alex-ionescu
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PROFESSIONAL SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Senior Python Developer with 7 years of experience building high-throughput backend systems
+and REST APIs for fintech and SaaS platforms. Deep expertise in FastAPI, PostgreSQL, AWS,
+and Docker. Passionate about clean code, system design, and mentoring junior engineers.
+Proven track record of delivering production systems serving 5M+ daily active users.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SKILLS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Languages:       Python (7 years, expert), SQL, Bash, TypeScript (basic)
+Frameworks:      FastAPI (4 years), SQLAlchemy, Alembic, Pydantic, Celery, pytest
+Databases:       PostgreSQL (5 years), Redis (2 years), MongoDB (1 year)
+Cloud & DevOps:  AWS (ECS, Lambda, RDS, S3, SQS, CloudWatch, IAM) — 4 years
+                 Docker, Docker Compose, GitHub Actions CI/CD, Terraform
+Monitoring:      Prometheus, Grafana, Datadog, AWS CloudWatch
+Other:           REST API design, JWT/OAuth2, Apache Kafka, Git/GitFlow, Agile/Scrum
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PROFESSIONAL EXPERIENCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SENIOR PYTHON DEVELOPER — PayFlow Technologies (Remote)
+March 2021 – Present (3 years 1 month)
+
+- Led the redesign of the core payments API from Flask to FastAPI, reducing average response
+  time by 40% and enabling async processing of 50,000+ transactions per minute.
+- Designed PostgreSQL schemas for a multi-tenant SaaS platform handling €2B in annual
+  transaction volume; implemented partitioning and advanced indexing, cutting query times by 60%.
+- Built and maintained a Docker-based microservices architecture (12 services) deployed on
+  AWS ECS Fargate with auto-scaling; achieved 99.97% uptime over 18 months.
+- Established GitHub Actions CI/CD pipelines with automated pytest suites (92% coverage),
+  Ruff/Black linting, and zero-downtime blue/green deployments to AWS.
+- Integrated Apache Kafka for real-time fraud detection event streams, processing 1M events/hour.
+- Mentored 4 junior developers, conducted 200+ code reviews, and authored 15+ ADRs.
+- Implemented AWS Lambda-based scheduled jobs for batch reconciliation, replacing cron-based
+  solutions and saving €3,000/month in infrastructure costs.
+
+PYTHON DEVELOPER — CloudStack Solutions (Bucharest, Romania)
+January 2019 – February 2021 (2 years 2 months)
+
+- Built RESTful APIs with FastAPI and SQLAlchemy for a B2B SaaS logistics platform serving
+  150 enterprise clients.
+- Migrated legacy Django monolith to FastAPI microservices, improving deployment frequency
+  from monthly to daily releases.
+- Designed and maintained AWS infrastructure (RDS PostgreSQL, S3, SQS, EC2) using
+  CloudFormation; implemented VPC with private subnets and security groups.
+- Wrote comprehensive pytest test suites with factory_boy and unittest.mock, achieving 87%
+  code coverage across all modules.
+- Containerized 8 services with Docker, created docker-compose environments for local dev,
+  and standardized image builds with multi-stage Dockerfiles.
+
+JUNIOR PYTHON DEVELOPER — StartupHub Bucharest
+June 2017 – December 2018 (1 year 7 months)
+
+- Developed backend features for an e-commerce platform using Django and PostgreSQL.
+- Implemented REST API endpoints for product catalog, cart, and order management.
+- Wrote unit tests with pytest, participated in daily stand-ups and sprint planning.
+- Maintained CI pipeline on Jenkins and managed deployments on AWS EC2.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EDUCATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Bachelor of Science in Computer Science
+Politehnica University of Bucharest — 2013–2017
+GPA: 9.2/10
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CERTIFICATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- AWS Certified Solutions Architect – Associate (2022)
+- AWS Certified Developer – Associate (2023)
+- HashiCorp Terraform Associate (2023)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PROJECTS & OPEN SOURCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+fastapi-auth-starter (GitHub, 340 stars): Production-ready FastAPI template with JWT auth,
+PostgreSQL, Alembic migrations, Docker, and GitHub Actions CI/CD.
+
+pg-query-optimizer (GitHub, 120 stars): CLI tool for analyzing PostgreSQL query plans and
+suggesting index optimizations.
+
+Languages:  Romanian (native), English (C2), French (B1)

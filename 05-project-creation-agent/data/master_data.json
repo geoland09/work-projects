@@ -1,0 +1,19 @@
+{
+  "project_types": ["Digital Transformation","Software Development","Infrastructure","Data Analytics","Cybersecurity"],
+  "standard_roles": [
+    {"role":"Project Manager","day_rate":850},
+    {"role":"Business Analyst","day_rate":650},
+    {"role":"Solution Architect","day_rate":900},
+    {"role":"Senior Developer","day_rate":750},
+    {"role":"Developer","day_rate":550},
+    {"role":"QA Engineer","day_rate":500},
+    {"role":"DevOps Engineer","day_rate":700}
+  ],
+  "clients": [
+    {"id":"C001","name":"Acme Corp","account_manager":"Sarah Johnson","tier":"Gold"},
+    {"id":"C002","name":"TechStart Ltd","account_manager":"Mike Peters","tier":"Silver"},
+    {"id":"C003","name":"GlobalBank PLC","account_manager":"James Wright","tier":"Platinum"}
+  ],
+  "delivery_frameworks": ["Agile","V-Model","Hybrid","Waterfall"],
+  "locations": ["London","Manchester","Edinburgh","Remote","Hybrid"]
+}

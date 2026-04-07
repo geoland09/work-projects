@@ -1,0 +1,89 @@
+MIHAI POPESCU
+Python Backend Developer
+Cluj-Napoca, Romania | mihai.popescu@email.com | +40 745 678 901
+LinkedIn: linkedin.com/in/mihai-popescu-dev
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PROFESSIONAL SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Python Backend Developer with 3 years of experience building web applications with Django
+and PostgreSQL. Strong foundation in REST API development, Docker, and agile methodologies.
+Currently transitioning toward cloud-native development and eager to deepen expertise in
+microservices architecture and modern async Python frameworks.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SKILLS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Languages:       Python (3 years), SQL, JavaScript (basic), HTML/CSS
+Frameworks:      Django (3 years), Django REST Framework, Celery, pytest, Flask (basic)
+Databases:       PostgreSQL (3 years), MySQL, SQLite
+DevOps:          Docker (1 year), Docker Compose, GitLab CI (basic), Linux/Bash
+Cloud:           No production cloud experience (completed AWS Cloud Practitioner course)
+Other:           REST API design, Django ORM, Git, Agile/Scrum, Jira
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PROFESSIONAL EXPERIENCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PYTHON DEVELOPER — WebApps Romania (Cluj-Napoca)
+July 2021 – Present (2 years 9 months)
+
+- Developed and maintained REST APIs for a multi-tenant HR management SaaS platform using
+  Django REST Framework, serving approximately 80 business clients.
+- Designed and optimized PostgreSQL schemas for employee, payroll, and attendance modules;
+  wrote complex queries with JOINs, subqueries, and window functions.
+- Built asynchronous task queues with Celery and Redis for email notifications, report
+  generation, and scheduled data exports.
+- Containerized the application with Docker and Docker Compose for consistent local
+  development environments; participated in basic CI/CD setup with GitLab CI.
+- Wrote pytest unit and integration tests for core business logic, achieving 72% code coverage.
+- Participated in code reviews, sprint planning, and retrospectives in a Scrum team of 6.
+- Integrated third-party payment APIs (Stripe, PayU) and maintained webhook handlers.
+
+JUNIOR PYTHON DEVELOPER — DevFactory (Cluj-Napoca)
+September 2020 – June 2021 (10 months)
+
+- Built Django CRUD applications for internal client projects including an inventory
+  management system and a basic CRM tool.
+- Implemented user authentication with Django's built-in auth system and session management.
+- Wrote SQL queries for reporting dashboards and maintained MySQL databases.
+- Deployed applications on bare-metal Linux servers using Nginx and Gunicorn.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EDUCATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Bachelor of Engineering in Software Engineering
+Technical University of Cluj-Napoca — 2016–2020
+GPA: 8.4/10
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CERTIFICATIONS & COURSES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- AWS Cloud Practitioner (2024) — completed, exam scheduled
+- Docker & Kubernetes: The Practical Guide — Udemy (2023)
+- Django for APIs — William S. Vincent (book, 2022)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PERSONAL PROJECTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+django-expense-tracker (GitHub): Personal finance tracking app with Django REST Framework,
+PostgreSQL, Celery for email reports, and Docker Compose setup.
+
+recipe-api (GitHub): Simple REST API for recipe management built with Django REST Framework,
+includes JWT authentication and basic image upload via Django Storages.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+NOTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- Currently learning FastAPI through online courses and side projects
+- No production AWS experience but actively studying for Solutions Architect Associate exam
+- Comfortable with Docker for development; no Kubernetes experience
+- No CI/CD pipeline ownership experience beyond basic GitLab CI config
+
+Languages: Romanian (native), English (B2)

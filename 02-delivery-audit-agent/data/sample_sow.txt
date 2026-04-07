@@ -1,0 +1,58 @@
+STATEMENT OF WORK (SoW)
+Project: CRM System Modernisation — Phase 1
+Client: Acme Corporation
+Prepared by: BrightPath Consulting
+Date: March 2026
+
+---
+
+1. PROJECT SCOPE
+
+This Statement of Work covers the design, development, testing, and deployment of a modernised
+Customer Relationship Management (CRM) platform for Acme Corporation. The project will migrate
+existing customer data from the legacy Oracle-based system to a cloud-native Salesforce instance,
+configure custom workflows, integrate with the existing ERP system, and train end-users across three
+regional offices (London, Warsaw, and Bucharest).
+
+Out of scope for this phase: mobile application development, third-party marketing automation
+integration, and data analytics dashboards (these are deferred to Phase 2).
+
+2. DELIVERABLES
+
+The following deliverables are expected upon project completion:
+  - Configured Salesforce CRM environment (sandbox + production)
+  - Data migration scripts and validated migration report
+  - Integration layer between Salesforce and SAP ERP
+  - User acceptance testing (UAT) sign-off documentation
+  - End-user training materials (manuals, video guides)
+  - Hypercare support plan (30 days post go-live)
+
+3. TIMELINE
+
+The project is planned to run from 01 April 2026 to 30 September 2026, divided into four phases:
+  - Phase A (Discovery & Design): April 2026
+  - Phase B (Configuration & Development): May – June 2026
+  - Phase C (Testing & UAT): July – August 2026
+  - Phase D (Go-Live & Hypercare): September 2026
+
+4. STAKEHOLDERS
+
+Key stakeholders involved in the engagement:
+  - Executive Sponsor: Jane Whitmore, CTO, Acme Corporation
+  - Project Manager (Client): David Osei, Acme IT Department
+  - Project Manager (Vendor): Sandra Popa, BrightPath Consulting
+  - Business Analyst: Tomasz Lewandowski, BrightPath Consulting
+  - IT Lead (Client): Robert Chen, Acme Infrastructure Team
+
+5. ASSUMPTIONS
+
+The following assumptions underpin this Statement of Work:
+  - Client will provide access to the legacy CRM database within 5 business days of project kick-off
+  - A dedicated Salesforce sandbox environment will be provisioned by the client
+  - Subject matter experts (SMEs) from Acme will be available for workshops during Phase A
+  - All necessary software licences for Salesforce will be procured by Acme prior to Phase B
+
+NOTE: The document does not include a formal budget section or cost breakdown. Pricing is referenced
+in the Master Services Agreement (MSA) attached separately. Additionally, no formal acceptance
+criteria have been documented in this SoW — these will be defined during the UAT phase and appended
+as an addendum. Exclusions beyond Phase 1 scope items mentioned above have not been formally listed.

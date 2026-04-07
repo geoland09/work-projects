@@ -1,0 +1,5 @@
+{
+  "required_fields": ["project_title","client_id","project_type","start_date","end_date","budget","currency","delivery_framework","project_manager","location","team_composition"],
+  "optional_fields": ["description","deliverables","technologies","assumptions","risks"],
+  "team_composition_schema": {"role":"string","count":"integer","day_rate":"number"}
+}

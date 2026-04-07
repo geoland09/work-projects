@@ -1,0 +1,30 @@
+{
+  "sow_checklist": [
+    "Project scope defined",
+    "Deliverables listed",
+    "Acceptance criteria present",
+    "Timeline included",
+    "Budget mentioned",
+    "Stakeholders identified",
+    "Assumptions listed",
+    "Exclusions stated"
+  ],
+  "project_plan_checklist": [
+    "WBS present",
+    "Milestones defined",
+    "Dependencies mapped",
+    "Resource allocation",
+    "Critical path identified",
+    "Risk buffer included",
+    "Baseline set",
+    "Approval sign-off"
+  ],
+  "risk_register_checklist": [
+    "Risk ID present",
+    "Impact rating",
+    "Probability rating",
+    "Mitigation plan",
+    "Risk owner assigned",
+    "Residual risk assessed"
+  ]
+}

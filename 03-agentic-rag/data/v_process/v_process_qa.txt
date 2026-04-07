@@ -1,0 +1,177 @@
+V-MODEL QUALITY ASSURANCE, ENTRY/EXIT CRITERIA, AND TRACEABILITY
+
+QUALITY ASSURANCE IN THE V-MODEL
+
+The V-Model integrates quality assurance (QA) throughout the entire development lifecycle, not just at the end. QA activities are embedded in every phase through a combination of reviews, inspections, audits, and formal testing.
+
+TYPES OF QA ACTIVITIES
+
+Static Testing (Verification)
+Static testing does not execute code. It includes:
+- Document reviews: Checking requirements, design, and test documents for completeness, consistency, and correctness.
+- Walkthroughs: The author presents their work to peers who ask questions and identify issues.
+- Technical inspections: Formal, structured reviews with defined roles (moderator, author, reviewers, recorder) following a checklist.
+- Static code analysis: Using tools to detect code quality issues, security vulnerabilities, and coding standard violations without running the code.
+
+Dynamic Testing (Validation)
+Dynamic testing executes the software and observes its behavior. All four testing phases on the right side of the V (unit, integration, system, UAT) are forms of dynamic testing.
+
+ENTRY AND EXIT CRITERIA
+
+Each V-Model phase has formal entry criteria (conditions that must be satisfied before the phase can begin) and exit criteria (conditions that must be satisfied before the phase can end and the next phase can begin). These criteria act as quality gates.
+
+REQUIREMENTS ANALYSIS
+Entry Criteria:
+- Project charter or contract signed
+- Stakeholders identified and available
+- Business case approved
+- Resources allocated (analysts, domain experts)
+- Development tools and collaboration environment set up
+
+Exit Criteria:
+- SRS reviewed and approved by all key stakeholders (customer, project manager, lead architect)
+- All requirements are uniquely identified with requirement IDs
+- All requirements are verifiable (can be tested)
+- No unresolved requirements conflicts
+- UAT test plan drafted
+- Initial RTM populated with all requirements
+- Requirements review sign-off document completed
+
+SYSTEM DESIGN
+Entry Criteria:
+- SRS approved and baselined
+- Architecture team assigned
+- Technology constraints and standards defined
+
+Exit Criteria:
+- SDD reviewed and approved
+- All SRS requirements are addressed in the SDD
+- System test plan drafted and reviewed
+- Architectural risks identified and mitigation plans in place
+- SDD baselined in version control
+
+ARCHITECTURE DESIGN
+Entry Criteria:
+- SDD approved and baselined
+- Module boundaries defined
+- Interface standards agreed upon
+
+Exit Criteria:
+- ADD reviewed and approved
+- All modules specified with clear interfaces
+- Database schema reviewed
+- Integration test plan drafted
+- ADD baselined in version control
+
+MODULE DESIGN
+Entry Criteria:
+- ADD approved and baselined
+- Development team assigned to modules
+
+Exit Criteria:
+- MDD reviewed and approved for each module
+- Unit test cases specified for each module
+- All algorithms and data structures specified
+- MDD baselined
+
+CODING
+Entry Criteria:
+- MDD approved for all modules to be coded
+- Development environment configured
+- Coding standards document available
+- Version control repository set up
+
+Exit Criteria:
+- All modules coded per MDD specifications
+- Code review completed for all modules
+- Static analysis run and critical issues resolved
+- Unit test stubs/drivers written
+- Code checked into version control with complete history
+
+UNIT TESTING
+Entry Criteria:
+- Coding phase exit criteria met
+- Unit test environment set up and verified
+- Unit test tools configured
+- Unit test plan approved
+
+Exit Criteria:
+- All planned unit test cases executed
+- Code coverage targets met (e.g., 80% line coverage minimum)
+- All critical and high-priority defects resolved and retested
+- Unit test report completed and approved
+- Defect metrics within acceptable thresholds
+
+INTEGRATION TESTING
+Entry Criteria:
+- Unit testing exit criteria met for all modules to be integrated
+- Integration test environment set up
+- Integration test plan approved
+- Stubs and drivers for non-integrated modules available
+
+Exit Criteria:
+- All planned integration test cases executed
+- All interface defects resolved and retested
+- Integration test report completed and approved
+- Performance baselines established for integrated components
+
+SYSTEM TESTING
+Entry Criteria:
+- Integration testing exit criteria met
+- System test environment configured to mirror production
+- System test plan approved
+- Test data prepared
+- Performance testing tools configured
+
+Exit Criteria:
+- All planned system test scenarios executed
+- All functional requirements verified
+- Performance requirements verified (load, stress test results within specification)
+- Security testing completed (no critical vulnerabilities open)
+- System test report completed and approved
+- Defect priority distribution acceptable (zero critical/high open defects)
+
+USER ACCEPTANCE TESTING (UAT)
+Entry Criteria:
+- System testing exit criteria met
+- UAT environment set up with production-equivalent configuration
+- UAT test plan approved by business stakeholders
+- Test users trained on system
+- Test data representing real business scenarios available
+
+Exit Criteria:
+- All UAT scenarios executed by business users
+- Formal acceptance sign-off obtained from authorized stakeholders
+- UAT report completed
+- Deployment plan approved
+- Training materials finalized
+- Support procedures in place
+
+TRACEABILITY MATRIX IN DETAIL
+
+The Requirements Traceability Matrix (RTM) is the central artifact that ties the entire V-Model together. It ensures that:
+- Every requirement has been implemented in design
+- Every requirement has been implemented in code
+- Every requirement has a corresponding test case
+- Every test case has been executed with a recorded result
+
+RTM STRUCTURE
+A typical RTM has the following columns:
+1. Req ID: Unique identifier (e.g., SRS-FR-001)
+2. Requirement Description: Brief description of the requirement
+3. Priority: High/Medium/Low or MoSCoW (Must/Should/Could/Won't)
+4. SDD Reference: Section of System Design Document that addresses this requirement
+5. ADD Reference: Section of Architecture Design Document
+6. MDD Reference: Module Design Document section/module name
+7. Source Code Reference: File/class/function name implementing it
+8. Test Case ID: Unit test case ID(s) covering this requirement
+9. Integration Test ID: Integration test case ID(s)
+10. System Test ID: System test case ID(s)
+11. UAT Test ID: UAT test case ID(s)
+12. Test Result: Pass/Fail/Not Tested
+13. Defect IDs: Any defects linked to this requirement
+14. Status: Open/Closed/Deferred
+
+DEFECT MANAGEMENT IN V-MODEL
+
+Defects found at any phase are logged in a defect tracking system with: severity, priority, phase found, phase introduced, description, steps to reproduce, and expected vs actual behavior. Defect metrics are tracked across the project: defect injection rate by phase, defect detection efficiency (DDE) = defects found in phase / total defects introduced in phase, cost of defect by discovery phase (defects found in requirements are 100x cheaper to fix than defects found in production).

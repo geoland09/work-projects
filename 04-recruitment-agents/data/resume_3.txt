@@ -1,0 +1,86 @@
+ANDREI STAN
+Junior Python Developer
+Iași, Romania | andrei.stan@email.com | +40 756 123 456
+GitHub: github.com/andrei-stan-dev
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PROFESSIONAL SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Motivated junior developer with 1 year of professional Python experience and a strong
+foundation in programming fundamentals from university. Enthusiastic about backend
+development and eager to grow into a mid-level role. Comfortable with basic Python
+scripting, simple REST APIs, and relational databases. Looking for a growth-oriented
+team where I can learn modern cloud and DevOps practices.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SKILLS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Languages:       Python (1 year, beginner-intermediate), Java (university), C (university)
+Frameworks:      Flask (basic), basic knowledge of Django from tutorials
+Databases:       MySQL (basic), SQLite
+Tools:           Git (basic), VS Code, Postman
+Testing:         Basic understanding of unit testing with Python unittest
+Other:           HTML/CSS, basic Linux commands, basic REST API concepts
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PROFESSIONAL EXPERIENCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+JUNIOR PYTHON DEVELOPER — MicroSoft Solutions SRL (Iași)
+April 2023 – Present (1 year)
+
+- Developed and maintained internal Python scripts for data processing and report generation
+  (CSV parsing, Excel export with openpyxl, email automation with smtplib).
+- Built a simple internal CRUD web application using Flask for employee time tracking,
+  connected to a MySQL database.
+- Fixed bugs in legacy Python 2 scripts and helped migrate them to Python 3.
+- Assisted senior developer with manual testing and writing basic documentation.
+- Participated in weekly team meetings and learned about Agile practices.
+
+INTERNSHIP — IT Department, Banca Transilvania (Iași)
+June 2022 – August 2022 (3 months)
+
+- Assisted with Python scripting for internal data validation and reconciliation tasks.
+- Wrote SQL queries for database reporting in MySQL.
+- Shadowed senior developers during code reviews and system design discussions.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EDUCATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Bachelor of Science in Computer Science
+"Alexandru Ioan Cuza" University of Iași — 2018–2022
+GPA: 7.8/10
+
+Relevant Coursework: Data Structures, Algorithms, Object-Oriented Programming (Java),
+Database Systems (MySQL), Operating Systems, Computer Networks, Web Technologies
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+COURSES & SELF-LEARNING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- Python Bootcamp — Udemy (2022): Completed basic Python programming course
+- CS50's Introduction to Web Programming — edX (2023): HTML, CSS, JavaScript, Flask basics
+- Currently watching free FastAPI tutorials on YouTube
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PERSONAL PROJECTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+todo-flask-app (GitHub): Simple to-do list web app built with Flask, SQLite, and basic
+HTML/CSS templates. No authentication or tests.
+
+weather-script (GitHub): Python script that fetches weather data from a free API using
+requests library and prints results to terminal.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WHAT I'M LEARNING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- Beginner FastAPI tutorial (in progress)
+- Reading "Python Crash Course" by Eric Matthes
+- Planning to start Docker tutorial next month
+
+Languages: Romanian (native), English (B1)

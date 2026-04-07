@@ -1,0 +1,20 @@
+PROJECT CREATION AGENT — SUBMISSION SUMMARY
+==================================================
+Project ID:         PROJ-2542
+Status:             submitted
+Submitted At:       2026-04-07T07:45:57.233233
+Accelerate URL:     https://accelerate.mock/projects/PROJ-2542
+
+PROJECT DETAILS
+--------------------------------------------------
+Project Title             Digital Transformation & Cloud Migration Programme
+Client ID                 C001
+Project Type              Digital Transformation
+Start Date                01/09/2025
+End Date                  28/02/2026
+Budget                    £447,000
+Currency                  EUR
+Delivery Framework        Agile
+Project Manager           Sarah Johnson
+Location                  London
+Status                    submitted

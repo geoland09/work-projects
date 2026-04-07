@@ -1,0 +1,7 @@
+{
+  "name": "Alex Chen",
+  "current_grade": "B",
+  "completed_courses": ["py101", "web101", "db101"],
+  "skill_level": "beginner",
+  "learning_goal": "Become a machine learning engineer who can build and deploy production ML models"
+}

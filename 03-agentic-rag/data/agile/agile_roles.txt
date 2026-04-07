@@ -1,0 +1,116 @@
+AGILE ROLES - SCRUM TEAM STRUCTURE AND RESPONSIBILITIES
+
+Scrum defines a single unit called the Scrum Team, which consists of three accountabilities: the Product Owner, the Scrum Master, and the Developers (previously called the Development Team). The Scrum Team is a cohesive unit of professionals focused on one objective at a time: the Product Goal.
+
+The Scrum Team is:
+- Small enough to remain nimble: typically 10 or fewer people. Research shows that smaller teams communicate better and are more productive.
+- Self-managing: The team members decide internally who does what, when, and how. There are no sub-teams or hierarchies within a Scrum Team.
+- Cross-functional: Together, the team has all the skills necessary to create value each Sprint — design, development, testing, and anything else required.
+- Accountable: The entire Scrum Team is accountable for creating a valuable, useful Increment every Sprint.
+
+1. PRODUCT OWNER (PO)
+
+The Product Owner is accountable for maximizing the value of the product resulting from the work of the Scrum Team. How this is done may vary widely across organizations, Scrum Teams, and individuals.
+
+Core Accountabilities:
+- Developing and explicitly communicating the Product Goal
+- Creating and clearly communicating Product Backlog items
+- Ordering Product Backlog items (prioritization)
+- Ensuring that the Product Backlog is transparent, visible, and understood
+
+The Product Owner is one person, not a committee. They may represent the needs of many stakeholders in the Product Backlog, but decisions are made by this individual. For the Product Owner to succeed, the entire organization must respect their decisions. Decisions are visible in the content and ordering of the Product Backlog, and through the inspectable Increment at the Sprint Review.
+
+Key skills of an effective Product Owner:
+- Domain expertise: Deep understanding of the business domain, user needs, and market dynamics.
+- Communication: Ability to clearly articulate requirements, priorities, and rationale to technical team members.
+- Decision-making: Willingness to make tough prioritization decisions with incomplete information.
+- Stakeholder management: Ability to gather input from diverse stakeholders and synthesize it into a coherent product vision and backlog.
+- Business acumen: Understanding of ROI, market dynamics, and competitive landscape.
+- Availability: Must be accessible to the development team daily for clarification and feedback.
+
+Product Owner vs. Business Analyst:
+In many organizations, a Business Analyst (BA) assists the Product Owner with requirements gathering, story writing, and acceptance criteria. However, the Product Owner is still the accountable party. The BA is a supporting role, not a separate accountability in Scrum.
+
+Product Owner Anti-Patterns to Avoid:
+- Absent PO: Not available to the team for questions, leaving developers to guess at requirements.
+- Committee PO: Multiple people sharing PO authority, leading to conflicting priorities.
+- PO as proxy: PO is not the real decision-maker; they must escalate every decision to "the business," causing bottlenecks.
+- Backlog neglect: Not continuously refining the backlog, leading to sprint planning dysfunction.
+- Story factory PO: Writes hundreds of stories without strategic prioritization or clear product goal.
+
+2. SCRUM MASTER (SM)
+
+The Scrum Master is accountable for establishing Scrum as defined in the Scrum Guide. They do this by helping everyone understand Scrum theory and practice, both within the Scrum Team and the organization.
+
+The Scrum Master is a servant leader: they lead by enabling, coaching, facilitating, and removing impediments — not by directing work. They are accountable for the effectiveness of the Scrum Team.
+
+Scrum Master Accountabilities for the Scrum Team:
+- Coaching team members in self-management and cross-functionality
+- Helping the Scrum Team focus on creating high-value Increments that meet the Definition of Done
+- Causing the removal of impediments to the Scrum Team's progress
+- Ensuring that all Scrum events take place and are positive, productive, and kept within the timebox
+
+Scrum Master Accountabilities for the Product Owner:
+- Helping find techniques for effective Product Goal definition and Product Backlog management
+- Helping the Scrum Team understand the need for clear and concise Product Backlog items
+- Helping establish empirical product planning for a complex environment
+- Facilitating stakeholder collaboration as requested or needed
+
+Scrum Master Accountabilities for the Organization:
+- Leading, training, and coaching the organization in its Scrum adoption
+- Planning and advising Scrum implementations within the organization
+- Helping employees and stakeholders understand and enact an empirical approach for complex work
+- Removing barriers between stakeholders and Scrum Teams
+
+Key skills of an effective Scrum Master:
+- Deep Scrum knowledge: Expert understanding of Scrum theory, rules, and practices (certified or equivalent experience).
+- Facilitation: Skilled at running productive meetings, resolving conflicts, and building team consensus.
+- Coaching: Ability to develop individuals and teams through questions, reflection, and active listening.
+- Systems thinking: Understanding of organizational dynamics and how to navigate organizational change.
+- Conflict resolution: Ability to surface and resolve team conflicts constructively.
+- Servant leadership: Ego-free focus on enabling others to succeed.
+
+Common Scrum Master Anti-Patterns:
+- The Scrum Police: Rigidly enforcing rules without understanding context or building team buy-in.
+- The Secretary: Just scheduling meetings and taking notes, not coaching or enabling the team.
+- The Hero: Taking on impediments personally instead of coaching the team to resolve them.
+- The Taskmaster: Assigning work and directing the team, undermining self-management.
+- Part-time SM: Acting as both Scrum Master and developer on the same team, creating conflicts of interest.
+
+3. DEVELOPERS (DEVELOPMENT TEAM)
+
+Developers are the people in the Scrum Team who are committed to creating any aspect of a usable Increment each Sprint. The specific skills needed by the Developers are often broad and will vary with the domain of work.
+
+Core Accountabilities:
+- Creating a plan for the Sprint — the Sprint Backlog
+- Instilling quality by adhering to a Definition of Done
+- Adapting their plan each day toward the Sprint Goal
+- Holding each other accountable as professionals
+
+Key characteristics:
+- Self-organizing: The team decides how to do the work, not management or the Scrum Master.
+- Cross-functional: Collectively they have all the skills to turn backlog items into a "Done" Increment.
+- No titles or sub-teams: There are no titles within the development team (no "lead developer" or "QA team") in Scrum. Everyone is a Developer, regardless of specific skills.
+- Shared accountability: The entire team succeeds or fails together; no individual is responsible for failing to deliver.
+
+Skills typically found in development teams:
+- Software engineering (frontend, backend, full-stack)
+- Quality assurance and testing (automated and manual)
+- UX/UI design
+- DevOps and infrastructure
+- Data engineering and analytics (as applicable)
+- Security engineering (as applicable)
+
+Optimal team size: 3-9 developers (excluding PO and SM). Fewer than 3 creates skill gaps and lack of redundancy; more than 9 requires too much coordination overhead and reduces agility.
+
+Team Topologies and Agile:
+Modern Agile organizations often use Team Topologies to design their team structures. Stream-aligned teams (aligned to business value streams) are the primary unit, supported by enabling teams (helping stream teams overcome obstacles), complicated-subsystem teams (handling specialized technical complexity), and platform teams (providing internal services).
+
+STAKEHOLDERS AND EXTENDED TEAM
+
+While not formal Scrum roles, stakeholders are essential to Scrum's success:
+- Executive sponsors: Provide strategic direction, resolve organizational impediments, and fund the product.
+- End users: The primary consumers of the product; their feedback drives product evolution.
+- Subject matter experts (SMEs): Provide domain knowledge during refinement and sprint reviews.
+- Architects and technical leads: May guide technical direction across teams in scaled environments.
+- UX researchers: Conduct user research to inform product decisions.

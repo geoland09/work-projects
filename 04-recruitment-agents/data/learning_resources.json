@@ -1,0 +1,162 @@
+[
+  {
+    "skill": "FastAPI",
+    "resource_name": "FastAPI Official Documentation & Tutorial",
+    "type": "tutorial",
+    "url": "https://fastapi.tiangolo.com/tutorial/",
+    "duration_hours": 10,
+    "level": "beginner"
+  },
+  {
+    "skill": "FastAPI",
+    "resource_name": "Building APIs with FastAPI and Python — Udemy",
+    "type": "course",
+    "url": "https://udemy.com/course/fastapi-python-api",
+    "duration_hours": 18,
+    "level": "intermediate"
+  },
+  {
+    "skill": "FastAPI",
+    "resource_name": "FastAPI Beyond CRUD — Full Production Patterns",
+    "type": "tutorial",
+    "url": "https://github.com/jod35/fastapi-beyond-CRUD",
+    "duration_hours": 12,
+    "level": "advanced"
+  },
+  {
+    "skill": "AWS",
+    "resource_name": "AWS Cloud Practitioner Essentials — AWS Training",
+    "type": "course",
+    "url": "https://aws.amazon.com/training/learn-about/cloud-practitioner/",
+    "duration_hours": 6,
+    "level": "beginner"
+  },
+  {
+    "skill": "AWS",
+    "resource_name": "AWS Certified Solutions Architect Associate — A Cloud Guru",
+    "type": "course",
+    "url": "https://acloudguru.com/course/aws-certified-solutions-architect-associate",
+    "duration_hours": 42,
+    "level": "intermediate"
+  },
+  {
+    "skill": "AWS",
+    "resource_name": "AWS for Python Developers — Real Python",
+    "type": "tutorial",
+    "url": "https://realpython.com/python-boto3-aws-s3/",
+    "duration_hours": 5,
+    "level": "intermediate"
+  },
+  {
+    "skill": "Docker",
+    "resource_name": "Docker Getting Started — Official Docs",
+    "type": "tutorial",
+    "url": "https://docs.docker.com/get-started/",
+    "duration_hours": 4,
+    "level": "beginner"
+  },
+  {
+    "skill": "Docker",
+    "resource_name": "Docker & Kubernetes: The Practical Guide — Udemy",
+    "type": "course",
+    "url": "https://udemy.com/course/docker-kubernetes-the-practical-guide/",
+    "duration_hours": 24,
+    "level": "intermediate"
+  },
+  {
+    "skill": "PostgreSQL",
+    "resource_name": "PostgreSQL Tutorial — postgresqltutorial.com",
+    "type": "tutorial",
+    "url": "https://www.postgresqltutorial.com/",
+    "duration_hours": 8,
+    "level": "beginner"
+  },
+  {
+    "skill": "PostgreSQL",
+    "resource_name": "Advanced PostgreSQL for Developers — PGConf",
+    "type": "course",
+    "url": "https://pgconf.eu/courses/advanced-postgresql",
+    "duration_hours": 20,
+    "level": "advanced"
+  },
+  {
+    "skill": "Kubernetes",
+    "resource_name": "Kubernetes for Beginners — KodeKloud",
+    "type": "course",
+    "url": "https://kodekloud.com/courses/kubernetes-for-the-absolute-beginners/",
+    "duration_hours": 15,
+    "level": "beginner"
+  },
+  {
+    "skill": "Kubernetes",
+    "resource_name": "Certified Kubernetes Application Developer (CKAD) — Linux Foundation",
+    "type": "course",
+    "url": "https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/",
+    "duration_hours": 40,
+    "level": "advanced"
+  },
+  {
+    "skill": "Redis",
+    "resource_name": "Redis University — RU101: Introduction to Redis Data Structures",
+    "type": "course",
+    "url": "https://university.redis.com/courses/ru101/",
+    "duration_hours": 8,
+    "level": "beginner"
+  },
+  {
+    "skill": "Redis",
+    "resource_name": "Caching with Redis in Python — Real Python",
+    "type": "tutorial",
+    "url": "https://realpython.com/python-redis/",
+    "duration_hours": 3,
+    "level": "intermediate"
+  },
+  {
+    "skill": "CI/CD",
+    "resource_name": "GitHub Actions — Official Documentation",
+    "type": "tutorial",
+    "url": "https://docs.github.com/en/actions",
+    "duration_hours": 6,
+    "level": "beginner"
+  },
+  {
+    "skill": "CI/CD",
+    "resource_name": "DevOps with GitHub Actions — Udemy",
+    "type": "course",
+    "url": "https://udemy.com/course/devops-with-github-actions/",
+    "duration_hours": 14,
+    "level": "intermediate"
+  },
+  {
+    "skill": "GraphQL",
+    "resource_name": "GraphQL with Python — Strawberry Docs",
+    "type": "tutorial",
+    "url": "https://strawberry.rocks/docs/",
+    "duration_hours": 6,
+    "level": "beginner"
+  },
+  {
+    "skill": "GraphQL",
+    "resource_name": "Fullstack GraphQL with FastAPI & Strawberry — Medium",
+    "type": "tutorial",
+    "url": "https://medium.com/fastapi-graphql-strawberry",
+    "duration_hours": 5,
+    "level": "intermediate"
+  },
+  {
+    "skill": "Python",
+    "resource_name": "Python Concurrency with asyncio — Manning",
+    "type": "book",
+    "url": "https://manning.com/books/python-concurrency-with-asyncio",
+    "duration_hours": 16,
+    "level": "advanced"
+  },
+  {
+    "skill": "Python",
+    "resource_name": "Fluent Python, 2nd Edition — O'Reilly",
+    "type": "book",
+    "url": "https://oreilly.com/library/view/fluent-python-2nd/9781492056348/",
+    "duration_hours": 30,
+    "level": "advanced"
+  }
+]

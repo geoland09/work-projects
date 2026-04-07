@@ -1,0 +1,10 @@
+anthropic
+streamlit
+python-dotenv
+pydantic
+chromadb
+sentence-transformers
+PyPDF2
+fpdf2
+torch
+transformers

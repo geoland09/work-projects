@@ -1,0 +1,155 @@
+[
+  {
+    "id": "py101",
+    "title": "Python Fundamentals",
+    "level": "beginner",
+    "category": "Python",
+    "prerequisites": [],
+    "duration_hours": 20,
+    "description": "Learn the core Python language: variables, data types, control flow, functions, and basic I/O."
+  },
+  {
+    "id": "py201",
+    "title": "Python OOP & Modules",
+    "level": "intermediate",
+    "category": "Python",
+    "prerequisites": ["py101"],
+    "duration_hours": 15,
+    "description": "Object-oriented programming in Python: classes, inheritance, decorators, and packaging your code as modules."
+  },
+  {
+    "id": "py301",
+    "title": "Advanced Python Patterns",
+    "level": "advanced",
+    "category": "Python",
+    "prerequisites": ["py201"],
+    "duration_hours": 20,
+    "description": "Metaclasses, descriptors, async/await, generators, and performance optimization techniques."
+  },
+  {
+    "id": "ds101",
+    "title": "Data Analysis with Pandas",
+    "level": "beginner",
+    "category": "Data Science",
+    "prerequisites": ["py101"],
+    "duration_hours": 18,
+    "description": "Load, clean, transform, and visualize data using Pandas and Matplotlib."
+  },
+  {
+    "id": "ds201",
+    "title": "Statistical Analysis & Probability",
+    "level": "intermediate",
+    "category": "Data Science",
+    "prerequisites": ["ds101"],
+    "duration_hours": 20,
+    "description": "Probability distributions, hypothesis testing, regression analysis, and statistical inference with Python."
+  },
+  {
+    "id": "ds301",
+    "title": "Machine Learning Fundamentals",
+    "level": "intermediate",
+    "category": "Data Science",
+    "prerequisites": ["ds201", "py201"],
+    "duration_hours": 25,
+    "description": "Supervised and unsupervised learning theory, model evaluation, cross-validation, and scikit-learn."
+  },
+  {
+    "id": "ml101",
+    "title": "Supervised Learning in Depth",
+    "level": "intermediate",
+    "category": "Machine Learning",
+    "prerequisites": ["ds301"],
+    "duration_hours": 22,
+    "description": "Deep dive into regression, classification, SVMs, decision trees, ensemble methods, and hyperparameter tuning."
+  },
+  {
+    "id": "ml201",
+    "title": "Unsupervised Learning & Clustering",
+    "level": "advanced",
+    "category": "Machine Learning",
+    "prerequisites": ["ml101"],
+    "duration_hours": 18,
+    "description": "K-means, DBSCAN, hierarchical clustering, PCA, t-SNE, and anomaly detection techniques."
+  },
+  {
+    "id": "ml301",
+    "title": "Deep Learning with PyTorch",
+    "level": "advanced",
+    "category": "Machine Learning",
+    "prerequisites": ["ml101"],
+    "duration_hours": 30,
+    "description": "Neural networks, CNNs, RNNs, transformers, training strategies, and deployment with PyTorch."
+  },
+  {
+    "id": "nlp101",
+    "title": "NLP Fundamentals",
+    "level": "intermediate",
+    "category": "Machine Learning",
+    "prerequisites": ["ds301"],
+    "duration_hours": 20,
+    "description": "Text preprocessing, embeddings, sentiment analysis, named entity recognition, and language model basics."
+  },
+  {
+    "id": "cv101",
+    "title": "Computer Vision",
+    "level": "advanced",
+    "category": "Machine Learning",
+    "prerequisites": ["ml301"],
+    "duration_hours": 25,
+    "description": "Image classification, object detection, segmentation, and transfer learning with convolutional networks."
+  },
+  {
+    "id": "web101",
+    "title": "Web Development Basics",
+    "level": "beginner",
+    "category": "Web Development",
+    "prerequisites": [],
+    "duration_hours": 15,
+    "description": "HTML, CSS, HTTP fundamentals, and an introduction to building web pages and understanding the web stack."
+  },
+  {
+    "id": "web201",
+    "title": "REST APIs with FastAPI",
+    "level": "intermediate",
+    "category": "Web Development",
+    "prerequisites": ["web101", "py201"],
+    "duration_hours": 18,
+    "description": "Design and build production-grade REST APIs with FastAPI, Pydantic validation, authentication, and OpenAPI docs."
+  },
+  {
+    "id": "db101",
+    "title": "SQL Fundamentals",
+    "level": "beginner",
+    "category": "Databases",
+    "prerequisites": [],
+    "duration_hours": 12,
+    "description": "Relational database concepts, SQL queries, joins, aggregations, indexes, and basic database design."
+  },
+  {
+    "id": "db201",
+    "title": "Database Design & Optimization",
+    "level": "intermediate",
+    "category": "Databases",
+    "prerequisites": ["db101"],
+    "duration_hours": 16,
+    "description": "Normalization, ER diagrams, query optimization, transactions, and an introduction to NoSQL databases."
+  },
+  {
+    "id": "devops101",
+    "title": "Docker & CI/CD Pipelines",
+    "level": "intermediate",
+    "category": "DevOps",
+    "prerequisites": ["web101"],
+    "duration_hours": 14,
+    "description": "Containerize applications with Docker, orchestrate with Docker Compose, and build automated CI/CD pipelines."
+  },
+  {
+    "id": "mlops101",
+    "title": "MLOps & Model Deployment",
+    "level": "advanced",
+    "category": "DevOps",
+    "prerequisites": ["ml101", "devops101"],
+    "duration_hours": 20,
+    "description": "Model versioning, experiment tracking with MLflow, serving models with FastAPI, and monitoring in production."
+  }
+]

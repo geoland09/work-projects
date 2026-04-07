@@ -1,0 +1,162 @@
+SENIOR PYTHON DEVELOPER
+TechNova Solutions — Remote / Hybrid (Bucharest, Romania)
+Full-Time | Engineering Department
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ABOUT TECHNOVA SOLUTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TechNova Solutions is a fast-growing B2B SaaS company specializing in AI-powered data
+analytics platforms for the logistics and supply chain industry. Founded in 2018 and
+headquartered in Bucharest with offices in Berlin and Amsterdam, we serve over 400 enterprise
+clients across 30 countries. Our engineering team of 80+ engineers builds scalable, cloud-native
+solutions that process over 10 billion events per month. We are Series B funded and expanding
+our backend engineering team to support our next phase of growth.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ROLE OVERVIEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+We are looking for a Senior Python Developer to join our Platform Engineering team. You will
+own the design, development, and maintenance of our core data ingestion and API layer. You will
+collaborate closely with product managers, data engineers, DevOps engineers, and frontend
+developers to deliver high-quality, production-grade systems.
+
+This is a hands-on senior individual contributor role with a clear pathway to a Staff Engineer or
+Engineering Lead position.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+KEY RESPONSIBILITIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- Design and implement scalable, high-performance RESTful APIs using FastAPI, adhering to
+  OpenAPI specification standards and best practices for API versioning and backward compatibility.
+
+- Architect and optimize PostgreSQL database schemas, write complex queries, manage migrations
+  with Alembic, and implement effective indexing and query optimization strategies for datasets
+  exceeding 500 million records.
+
+- Build, deploy, and maintain containerized microservices using Docker and Docker Compose,
+  ensuring consistent local development and production parity environments.
+
+- Lead the design and implementation of AWS-based cloud infrastructure including services such
+  as ECS, Lambda, S3, RDS, SQS, and CloudWatch, ensuring high availability, fault tolerance,
+  and cost optimization.
+
+- Establish and maintain CI/CD pipelines using GitHub Actions, ensuring automated testing,
+  code quality gates (coverage >85%), and zero-downtime deployment strategies including
+  blue/green and canary releases.
+
+- Conduct thorough code reviews, mentor junior and mid-level developers, contribute to
+  engineering standards, and participate in architecture decision records (ADRs).
+
+- Collaborate with the data engineering team to integrate streaming data pipelines built on
+  Apache Kafka, ensuring real-time data consistency and system resilience.
+
+- Implement comprehensive unit, integration, and end-to-end tests using pytest, maintain
+  test fixtures, mock external dependencies, and ensure regression coverage across all modules.
+
+- Participate in on-call rotations, troubleshoot production incidents, perform root cause
+  analysis, and implement permanent fixes to improve system reliability and uptime (target SLA: 99.9%).
+
+- Write clear, maintainable technical documentation including system design documents, runbooks,
+  ADRs, and inline code documentation using docstrings and type annotations.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+REQUIRED SKILLS & QUALIFICATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- 5+ years of professional Python development experience (Python 3.9+), with deep knowledge
+  of async programming (asyncio, aiohttp), type annotations, decorators, metaclasses, and
+  advanced OOP patterns.
+
+- Strong proficiency with FastAPI for building production REST APIs, including dependency
+  injection, middleware, background tasks, WebSockets, and OAuth2/JWT authentication.
+
+- 3+ years of PostgreSQL experience including schema design, normalization, complex joins,
+  window functions, CTEs, stored procedures, partitioning, and performance tuning.
+
+- Solid Docker experience: writing multi-stage Dockerfiles, managing docker-compose environments,
+  optimizing image size, understanding networking, volumes, and container security.
+
+- 2+ years hands-on AWS experience with core services: EC2, ECS/Fargate, RDS, S3, Lambda,
+  SQS, SNS, IAM, VPC, CloudWatch, and CloudFormation or Terraform for infrastructure as code.
+
+- Proven experience with CI/CD pipelines using tools such as GitHub Actions, Jenkins, or
+  GitLab CI, including building automated test suites, code coverage enforcement, and
+  deployment automation.
+
+- Excellent understanding of REST API design principles, HTTP semantics, status codes, pagination,
+  rate limiting, idempotency, and API security best practices.
+
+- Strong grasp of software engineering principles: SOLID, DRY, KISS, design patterns (Factory,
+  Strategy, Observer, Repository), and microservices architecture patterns.
+
+- Experience with version control using Git (branching strategies: GitFlow, trunk-based development),
+  pull request workflows, and collaborative code review processes.
+
+- Proficient in writing and maintaining automated tests with pytest, unittest.mock, factory_boy,
+  and understanding of test pyramid principles.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+NICE-TO-HAVE (BONUS SKILLS)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- Kubernetes (K8s) experience: Helm charts, pod autoscaling, network policies, persistent
+  volumes, and kubectl proficiency. Experience with EKS on AWS is a strong plus.
+
+- Redis experience for caching, session management, pub/sub messaging, and rate limiting
+  implementations (Redis Cluster, Sentinel).
+
+- GraphQL API development using Strawberry or Ariadne, schema design, resolvers, dataloaders,
+  and GraphQL-specific security considerations.
+
+- Experience with Apache Kafka or AWS Kinesis for event-driven architecture and stream processing.
+
+- Knowledge of Elasticsearch for full-text search and log aggregation.
+
+- Familiarity with monitoring and observability tools: Prometheus, Grafana, Datadog, or AWS CloudWatch.
+
+- Experience with data engineering tools: Airflow, dbt, Spark (PySpark), or similar.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SOFT SKILLS & CULTURE FIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- Excellent communication skills in English (written and verbal) — you will work in an
+  international, fully remote-friendly team across multiple time zones.
+
+- Strong ownership mindset: you take responsibility for your work end-to-end, from design
+  through deployment and monitoring.
+
+- Data-driven and pragmatic decision-making: you prioritize evidence over opinion and know
+  when to ship an MVP vs. over-engineer.
+
+- Collaborative and empathetic: you give constructive, actionable code review feedback and
+  lift others around you.
+
+- Comfortable with ambiguity and fast pace: our product evolves quickly, and you adapt to
+  changing requirements without losing quality standards.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WHAT WE OFFER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- Competitive salary: €60,000 – €85,000 annually (based on experience)
+- Stock options in our Series B company
+- 25 days paid vacation + public holidays
+- €2,000/year personal learning & development budget
+- Remote-first culture with optional Bucharest office access
+- Top-tier hardware setup (MacBook Pro M3, 4K monitor)
+- Annual company retreats (last one was in Lisbon!)
+- Health insurance and wellness stipend
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+HOW TO APPLY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Send your CV and a brief cover letter to careers@technova-solutions.io with the subject line
+"Senior Python Developer — [Your Name]". We aim to respond within 5 business days.
+
+TechNova Solutions is an equal opportunity employer. We celebrate diversity and are committed
+to creating an inclusive environment for all employees.

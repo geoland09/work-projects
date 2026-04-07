@@ -1,0 +1,56 @@
+AGILE METHODOLOGY - OVERVIEW AND PRINCIPLES
+
+Agile is a software development philosophy and set of practices that emphasizes iterative delivery, collaboration, customer feedback, and adaptability over rigid planning and comprehensive documentation. It emerged as a response to the limitations of heavyweight, plan-driven methodologies like the waterfall model, which struggled to accommodate changing requirements and deliver business value quickly.
+
+HISTORICAL CONTEXT
+
+In February 2001, seventeen software practitioners gathered at the Snowbird ski resort in Utah to discuss lightweight development methods. They produced a short but revolutionary document: the Agile Manifesto. The authors included Kent Beck (creator of Extreme Programming), Martin Fowler, Jeff Sutherland (co-creator of Scrum), Ken Schwaber (co-creator of Scrum), Alistair Cockburn (creator of Crystal), Dave Thomas, and other influential practitioners. Their manifesto distilled years of practical experience into a coherent philosophy that would reshape the software industry.
+
+THE AGILE MANIFESTO
+
+The Agile Manifesto consists of four core values and twelve supporting principles.
+
+The Four Core Values:
+1. Individuals and interactions OVER processes and tools
+The manifesto recognizes that software is made by people, not processes. While processes and tools have their place, great teams working together effectively will outperform mediocre teams following rigidly defined processes. Face-to-face communication, collaboration, and human judgment are prioritized.
+
+2. Working software OVER comprehensive documentation
+The primary measure of progress in Agile is working software. Documentation is valuable, but it is a means to an end, not an end in itself. Agile teams produce just enough documentation to support development, not exhaustive specifications that no one reads. The emphasis is on demonstrating value through functional software, ideally delivered frequently.
+
+3. Customer collaboration OVER contract negotiation
+Agile projects treat customers as active participants, not as parties on the other side of a contract. Instead of defining all requirements upfront in a fixed contract and then arguing about scope changes, Agile fosters ongoing collaboration where customers regularly review working software, provide feedback, and help prioritize what gets built next.
+
+4. Responding to change OVER following a plan
+In a rapidly changing world, the ability to adapt is more valuable than the ability to follow a pre-defined plan. Agile teams embrace change, even late in development, because the ability to respond to new information is a competitive advantage. Plans are made but held loosely, updated as new information emerges.
+
+THE TWELVE PRINCIPLES
+
+The manifesto is supported by twelve principles that guide how Agile teams operate:
+1. Our highest priority is to satisfy the customer through early and continuous delivery of valuable software.
+2. Welcome changing requirements, even late in development. Agile processes harness change for the customer's competitive advantage.
+3. Deliver working software frequently, from a couple of weeks to a couple of months, with a preference for the shorter timescale.
+4. Business people and developers must work together daily throughout the project.
+5. Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.
+6. The most efficient and effective method of conveying information to and within a development team is face-to-face conversation.
+7. Working software is the primary measure of progress.
+8. Agile processes promote sustainable development. The sponsors, developers, and users should be able to maintain a constant pace indefinitely.
+9. Continuous attention to technical excellence and good design enhances agility.
+10. Simplicity — the art of maximizing the amount of work not done — is essential.
+11. The best architectures, requirements, and designs emerge from self-organizing teams.
+12. At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly.
+
+AGILE FRAMEWORKS AND METHODS
+
+Agile is an umbrella term; it describes a philosophy and set of values. Several specific frameworks and methods implement Agile principles:
+
+Scrum: The most widely adopted Agile framework, Scrum organizes work into time-boxed sprints (typically 2-4 weeks), with defined ceremonies and roles. Scrum provides a lightweight structure for managing complex product development.
+
+Kanban: A visual workflow management method that uses a board with columns representing stages of work (To Do, In Progress, Done). Kanban focuses on limiting work-in-progress (WIP) and maximizing flow. It has no sprints or prescribed roles.
+
+Extreme Programming (XP): An Agile method that emphasizes engineering practices: test-driven development (TDD), pair programming, continuous integration, refactoring, and collective code ownership.
+
+SAFe (Scaled Agile Framework): An enterprise-scale Agile framework that provides guidance for organizations scaling Agile across multiple teams and value streams.
+
+WHY AGILE WORKS
+
+Agile works because it aligns software development with how complex work actually unfolds in practice. Requirements are rarely fully known upfront; they emerge through discovery. Technology creates new possibilities that weren't apparent at project start. Market conditions change. Agile provides a framework for navigating this complexity by delivering value incrementally and continuously incorporating feedback. The result is software that better meets actual user needs, delivered in a way that can adapt to a changing world.
